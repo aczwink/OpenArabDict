@@ -47,7 +47,5 @@ root:
               text:
                 - cook
           derived:
-            - text: طَبَّاخُونَ
+            - text: طَبَّاخُون
               derivation: plural
-              type: noun
-              gender: male

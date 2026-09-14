@@ -36,4 +36,4 @@ root:
                 - push button
           derived:
             - derivation: plural
-              text: أَزْرار
+              text: أَزْرَار

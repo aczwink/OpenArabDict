@@ -48,11 +48,9 @@ root:
               text:
                 - hearer, listener
           derived:
-            - text: سَامِعُونَ
+            - text: سَامِعُون
               derivation: plural
-              type: noun
-              gender: male
-              translations: []
+              
         - text: سَمَّاعَة
           derivation: meaning-related
           type: noun
@@ -95,10 +93,8 @@ root:
               text:
                 - hearer, listener
           derived:
-            - text: مُسْتَمِعُونَ
+            - text: مُسْتَمِعُون
               derivation: plural
-              type: noun
-              gender: male
               translations:
                 - complete: true
                   dialect: msa

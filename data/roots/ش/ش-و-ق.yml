@@ -34,10 +34,8 @@ root:
               text:
                 - longing, yearning, craving, desire, wish
           derived:
-            - text: أَشْواق
+            - text: أَشْوَاق
               derivation: plural
-              type: noun
-              gender: male
 
     - form: 2
       type: verb

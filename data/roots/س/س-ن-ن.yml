@@ -34,11 +34,9 @@ root:
               text:
                 - tooth (also, e.g., of a comb, of a saw blade)
           derived:
-            - text: أَسْنَان⁩
+            - text: أَسْنَان
               derivation: plural
-              type: noun
-              gender: female
-              translations: []
+              
     - text: سُنَّة
       type: noun
       gender: female

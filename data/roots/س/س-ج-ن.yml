@@ -43,7 +43,7 @@ root:
                 - prisoner, prison inmate, convict
           derived:
             - derivation: plural
-              text: سُجَناء
+              text: سُجَنَاء
 
         - derivation: passive-participle
           type: noun

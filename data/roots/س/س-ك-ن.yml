@@ -55,8 +55,5 @@ root:
               text:
                 - dweller, inhabitant, resident, occupant
           derived:
-            - text: سُكّان
+            - text: سُكَّان
               derivation: plural
-              type: noun
-              gender: male
-              translations: []

@@ -67,15 +67,15 @@ function SupportsModernStandardArabic(lexeme: OpenArabDictLexeme, builder: DBBui
 {
     for (const sense of lexeme.senses)
     {
-        if(sense.units.length !== 1)
-            throw new Error("Function not implemented. 2: " + lexeme.text);
-        const unitId = sense.units[0].id;
-        const translations = builder.GetTranslations(unitId);
-        for (const entry of translations!)
+        for (const unit of sense.units)
         {
-            const type = DialectTree.MapIdToType(entry.dialectId)
-            if(type === DialectType.ModernStandardArabic)
-                return true;
+            const translations = builder.GetTranslations(unit.id)!;
+            for (const entry of translations)
+            {
+                const type = DialectTree.MapIdToType(entry.dialectId)
+                if(type === DialectType.ModernStandardArabic)
+                    return true;
+            }
         }
     }
     return false;
