@@ -52,7 +52,8 @@ root:
               type: noun
               gender: male
               translations: []
-            - text: عَاطِفِيّ⁩
+              
+            - text: عَاطِفِيّ
               derivation: nisba
               type: adjective
               gender: male

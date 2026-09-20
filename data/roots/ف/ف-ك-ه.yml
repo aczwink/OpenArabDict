@@ -35,5 +35,5 @@ root:
           text:
             - fruit
       derived:
-        - text: فَوَاكِه⁩
+        - text: فَوَاكِه
           derivation: plural

@@ -150,5 +150,5 @@ root:
           text:
             - foot (also as a measure of length)
       derived:
-        - text: أقدام
+        - text: أَقْدَام
           derivation: plural

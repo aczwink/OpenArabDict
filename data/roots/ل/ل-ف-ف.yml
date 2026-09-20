@@ -49,4 +49,4 @@ root:
             - letter file
       derived:
         - derivation: plural
-          text: مِلَفّات
+          text: مِلَفَّات

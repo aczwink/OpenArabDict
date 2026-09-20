@@ -138,11 +138,8 @@ root:
           text:
             - sacrifice, offering, immolation, oblation
       derived:
-        - text: قَرابِين
+        - text: قَرَابِين
           derivation: plural
-          type: noun
-          gender: male
-          translations: []
 
     - text: قَرَابَة
       type: noun
