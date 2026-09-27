@@ -22,15 +22,37 @@ import { TargetAdjectiveNounDerivation } from "@aczwink/openarabicconjugation/di
 import { Gender } from "@aczwink/openarabicconjugation/dist/Definitions";
 import { GenerateAllPossibleTextsFromDerivation } from "../shared";
 import { WordDefinitionValidator } from "../validation/WordDefinitionValidator";
+import { DialectTree } from "@aczwink/openarabdict-openarabicconjugation-bridge";
+
+function SupportsModernStandardArabic(validator: WordDefinitionValidator): boolean
+{
+    for (const sense of validator.senses)
+    {
+        for (const unit of sense.lexicalUnits)
+        {
+            for (const entry of unit.translations)
+            {
+                const type = DialectTree.MapIdToType(entry.dialectId);
+                if(type === DialectType.ModernStandardArabic)
+                    return true;
+            }
+        }
+    }
+    return false;
+}
 
 export function ValidateText(builder: DBBuilder, validator: WordDefinitionValidator)
 {
-    for (const parent of validator.parents)
+    if(SupportsModernStandardArabic(validator))
     {
-        const generated = GenerateAllPossibleTextsFromDerivation(parent, builder)                
-        if(generated !== undefined)
-            validator.ValidateAnyOf("text", generated);
+        for (const parent of validator.parents)
+        {
+            const generated = GenerateAllPossibleTextsFromDerivation(parent, builder, DialectType.ModernStandardArabic);
+            if(generated !== undefined)
+                validator.ValidateAnyOf("text", generated);
+        }
     }
+    
 
     switch(validator.sourceTreeTrace?.type)
     {

@@ -43,14 +43,14 @@ export function ExtractRoot(builder: DBBuilder, parent?: TreeTrace)
     return root;
 }
 
-function GenerateAllPossibleTextsFromDerivationForVerb(parent: OpenArabDictParent, builder: DBBuilder)
+function GenerateAllPossibleTextsFromDerivationForVerb(parent: OpenArabDictParent, builder: DBBuilder, dialectType: DialectType)
 {
     const conjugator = new Conjugator;
 
     const verbData = builder.GetVerbLexicalUnit(parent.id);
     const root = builder.GetRoot(verbData.rootId);
         
-    const verbInstance = CreateVerbFromOADVerb(DialectType.ModernStandardArabic, root, verbData);
+    const verbInstance = CreateVerbFromOADVerb(dialectType, root, verbData);
 
     switch(parent.type)
     {
@@ -63,32 +63,26 @@ function GenerateAllPossibleTextsFromDerivationForVerb(parent: OpenArabDictParen
     }
 }
 
-function SupportsModernStandardArabic(lexeme: OpenArabDictLexeme, builder: DBBuilder): boolean
+function SupportsModernStandardArabic(unitId: string, builder: DBBuilder): boolean
 {
-    for (const sense of lexeme.senses)
+    const translations = builder.GetTranslations(unitId)!;
+    for (const entry of translations)
     {
-        for (const unit of sense.units)
-        {
-            const translations = builder.GetTranslations(unit.id)!;
-            for (const entry of translations)
-            {
-                const type = DialectTree.MapIdToType(entry.dialectId)
-                if(type === DialectType.ModernStandardArabic)
-                    return true;
-            }
-        }
+        const type = DialectTree.MapIdToType(entry.dialectId)
+        if(type === DialectType.ModernStandardArabic)
+            return true;
     }
     return false;
 }
 
-export function GenerateAllPossibleTextsFromDerivation(parent: OpenArabDictParent, builder: DBBuilder)
+export function GenerateAllPossibleTextsFromDerivation(parent: OpenArabDictParent, builder: DBBuilder, dialectType: DialectType)
 {
     switch(parent.type)
     {
         case OpenArabDictParentType.CharacteristicNoun:
         case OpenArabDictParentType.NounOfPlace:
         case OpenArabDictParentType.ToolNoun:
-            return GenerateAllPossibleTextsFromDerivationForVerb(parent, builder);
+            return GenerateAllPossibleTextsFromDerivationForVerb(parent, builder, dialectType);
         case OpenArabDictParentType.Plural:
             {
                 const parentUnitPOS = builder.GetLexicalUnit(parent.id);
@@ -96,23 +90,23 @@ export function GenerateAllPossibleTextsFromDerivation(parent: OpenArabDictParen
                 if(hasGender)
                     throw new Error("Singulars do have to have a gender: " + parentUnitPOS.type);
                 const parentLexeme = builder.GetLexemeFromLexicalUnitId(parent.id);
-                if(!SupportsModernStandardArabic(parentLexeme, builder))
+                if(!SupportsModernStandardArabic(parent.id, builder))
                     break;
 
                 const conjugator = new Conjugator;
 
                 const reconstructed = ArabicText.ReconstructFullyVocalizedWord(parentLexeme.text);
-                const generated = conjugator.DeriveSoundAdjectiveOrNoun(reconstructed, Mapping.MapGender(parentUnitPOS.gender), TargetAdjectiveNounDerivation.DerivePluralSameGender, DialectType.ModernStandardArabic);
+                const generated = conjugator.DeriveSoundAdjectiveOrNoun(reconstructed, Mapping.MapGender(parentUnitPOS.gender), TargetAdjectiveNounDerivation.DerivePluralSameGender, dialectType);
 
                 const soundPlurals = [generated];
 
                 if(parentUnitPOS.gender === OpenArabDictGender.Male)
                 {
-                    const withTaMarbuta = conjugator.DeriveSoundAdjectiveOrNoun(reconstructed, Gender.Male, TargetAdjectiveNounDerivation.DeriveFeminineSingular, DialectType.ModernStandardArabic);
+                    const withTaMarbuta = conjugator.DeriveSoundAdjectiveOrNoun(reconstructed, Gender.Male, TargetAdjectiveNounDerivation.DeriveFeminineSingular, dialectType);
                     const reconstructed2 = ArabicText.ReconstructFullyVocalizedWord(VocalizedWordTostring(withTaMarbuta));
 
                     //many male nouns also often have the "-at" plural
-                    const generated = conjugator.DeriveSoundAdjectiveOrNoun(reconstructed2, Gender.Female, TargetAdjectiveNounDerivation.DerivePluralSameGender, DialectType.ModernStandardArabic);
+                    const generated = conjugator.DeriveSoundAdjectiveOrNoun(reconstructed2, Gender.Female, TargetAdjectiveNounDerivation.DerivePluralSameGender, dialectType);
                     soundPlurals.push(generated);
                 }
 

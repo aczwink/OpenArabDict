@@ -60,7 +60,7 @@ export function InferTextFromDerivation(builder: DBBuilder, validator: WordDefin
             break;
         }
         
-        const generated = GenerateAllPossibleTextsFromDerivation(parent, builder);
+        const generated = GenerateAllPossibleTextsFromDerivation(parent, builder, DialectType.ModernStandardArabic);
         if(generated?.length === 1)
             validator.InferValue("text", generated[0]);
 
