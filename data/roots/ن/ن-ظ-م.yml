@@ -103,15 +103,10 @@ root:
         - text: نِظَامِيّ
           derivation: nisba
           type: adjective
-          gender: male
           translations:
             - dialect: msa
               source: hw4
-              url: http://ejtaal.net/aa/#hw4=1160
+              source-page: 1147
               text:
+                - orderly, regular, normal
                 - regular (army)
-          derived:
-            - text: نِظَامِيَّة
-              derivation: feminine
-              type: adjective
-              gender: female

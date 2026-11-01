@@ -29,3 +29,12 @@ root:
           source-page: 802
           text:
             - to pillage, plunder, sack, loot
+
+    - text: غَنَم
+      type: noun
+      translations:
+        - dialect: msa
+          source: hw4
+          source-page: 803
+          text:
+            - sheep (and goats), small cattle

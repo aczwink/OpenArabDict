@@ -81,6 +81,18 @@ root:
                   text:
                     - responsibility (عن for)
 
+    - form: 5 #TODO: wrong should be تسول
+      type: verb
+      derived:
+        - derivation: active-participle #TODO: wrong should be متسول
+          type: noun
+          translations:
+            - dialect: msa
+              source: hw4
+              source-page: 455
+              text:
+                - beggar
+
     - form: 6
       type: verb
       translations:

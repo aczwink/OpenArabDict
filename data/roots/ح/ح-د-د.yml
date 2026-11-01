@@ -117,6 +117,10 @@ root:
               text:
                 - limitation, delimitation
                 - determination, fixation, appointment
+              usage:
+                - text: على التحديد
+                  translation: to be exact ..., strictly speaking ...; precisely, exactly
+                  type: meaning-in-context
 
     - type: verb
       dialect: msa

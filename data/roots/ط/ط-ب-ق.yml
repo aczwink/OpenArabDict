@@ -74,4 +74,9 @@ root:
           source: hw4
           source-page: 646
           text:
+            - class, category
             - social class
+          usage:
+            - text: طبقة الصوت
+              translation: register, pitch (of a voice)
+              type: example

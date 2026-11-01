@@ -38,3 +38,12 @@ root:
               source-page: 773
               text:
                 - fault, defect, blemish, flaw, shortcoming, imperfection
+                - shame, disgrace
+            - dialect: eg
+              source: hw4
+              source-page: 773
+              text: []
+              usage:
+                - text: عيب عليك
+                  translation: shame on you! you ought to be ashamed!
+                  type: example
