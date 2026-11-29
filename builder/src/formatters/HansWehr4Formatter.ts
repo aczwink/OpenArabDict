@@ -37,6 +37,7 @@ function ReplaceAbbreviations(input: string): string
 {
     const abbreviations = [
         { abbrev: "foll.", text: "following" },
+        { abbrev: "Fr.", text: "French" },
         { abbrev: "genit.", text: "genitive" },
         { abbrev: "gram.", text: "grammar" },
         { abbrev: "mil.", text: "military" },

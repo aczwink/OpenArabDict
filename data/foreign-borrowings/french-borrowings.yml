@@ -15,6 +15,15 @@
 #  along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 words:
+  - text: بْرُونْز
+    type: noun
+    translations:
+      - dialect: msa
+        source: hw4
+        source-page: 69
+        text:
+          - (Fr.) bronze
+
   - text: بَنْك
     type: noun
     gender: male

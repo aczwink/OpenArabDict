@@ -56,6 +56,15 @@ root:
           source-page: 126
           text:
             - forbid (in religion)
+      derived:
+        - derivation: passive-participle
+          type: adjective
+          translations:
+            - dialect: msa
+              source: hw4
+              source-page: 202
+              text:
+                - forbidden, interdicted
 
     - type: verb
       dialect: msa
