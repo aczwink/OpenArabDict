@@ -83,6 +83,14 @@ root:
           source-page: 208
           text:
             - to do right, act well
+            - to know (ه how to do s.th.), be able (ه to do s.th.)
+          usage:
+            - text: احسنت
+              translation: well done! bravo!
+              type: example
+            - text: لا يحسن ان 
+              translation: he is not capable of ..., he is not able to ...
+              type: example
       derived:
         - text: مُحْسِن
           derivation: active-participle

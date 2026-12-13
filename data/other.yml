@@ -738,12 +738,14 @@ words:
           - |-
             1. cage
             2. birdcage
+
   - text: بَال
     type: noun
     gender: male
     translations:
       - dialect: msa
-        source: hw4-free-text
+        source: hw4
+        source-page: 101
         text:
           - mind
 

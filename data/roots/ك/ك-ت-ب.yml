@@ -95,3 +95,13 @@ root:
           derived:
             - derivation: plural
               text: مَكَاتِيب
+
+            - derivation: definite-state
+              text: الْمَكْتُوب
+              translations:
+                - complete: true
+                  dialect: msa
+                  source: hw4
+                  source-page: 952
+                  text:
+                    - destiny, the predetermined course of events

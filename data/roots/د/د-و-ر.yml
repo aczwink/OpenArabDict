@@ -38,6 +38,11 @@ root:
           text:
             - turn (tr/intr.)
             - roam around
+        - dialect: ma
+          source: wiktionary
+          text:
+            - to do
+          url: https://en.wiktionary.org/wiki/%D8%AF%D8%A7%D8%B1#Moroccan_Arabic
       derived:
         - text: دَوْر
           derivation: verbal-noun

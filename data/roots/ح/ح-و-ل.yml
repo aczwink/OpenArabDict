@@ -155,6 +155,19 @@ root:
               text:
                 - to try
 
+    - form: 4
+      type: verb
+      derived:
+        - derivation: passive-participle
+          type: adjective
+          translations:
+            - complete: true
+              dialect: msa
+              source: hw4
+              source-page: 255
+              text:
+                - inconceivable, unthinkable, impossible, absurd, preposterous, unattainable
+
     - type: verb
       form: 5
       translations:
@@ -228,3 +241,12 @@ root:
               around, about
 
               من حوله (= حوله) around him (or it), about him (or it)
+
+    - text: حَوَالَيْ
+      type: preposition
+      translations:
+        - dialect: msa
+          source: hw4
+          source-page: 254
+          text:
+            - around, about

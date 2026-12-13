@@ -81,10 +81,22 @@ root:
                   text:
                     - responsibility (عن for)
 
-    - form: 5 #TODO: wrong should be تسول
+    - form:
+        stem: 2 #TODO: this is سوّل
+      type: verb
+      translations:
+        - dialect: ma
+          source: wiktionary
+          text:
+            - (transitive or intransitive) to ask
+          url: https://en.wiktionary.org/wiki/%D8%B3%D9%88%D9%84#Moroccan_Arabic
+
+    - form:
+        stem: 5
+        type: irregular
       type: verb
       derived:
-        - derivation: active-participle #TODO: wrong should be متسول
+        - derivation: active-participle
           type: noun
           translations:
             - dialect: msa

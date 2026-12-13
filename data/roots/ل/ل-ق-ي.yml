@@ -18,15 +18,17 @@ root:
   radicals: ل-ق-ي
   words:
     - type: verb
-      dialect: msa
       form:
         stem: 1
-        parameters: ia
+        variants:
+          - dialect: msa
+            parameters: ia
       translations:
         - dialect: msa
-          source: hw4-free-text
+          source: hw4
+          source-page: 1026
           text:
-            - to find (ه, ه s.o., s.th.)
+            - to find (ه ,ه s.o., s.th.)
       derived:
         - text: لِقَاء
           derivation: verbal-noun

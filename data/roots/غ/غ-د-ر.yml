@@ -25,6 +25,13 @@ root:
           - dialect: msa
             parameters: au
       type: verb
+      translations:
+        - complete: true
+          dialect: msa
+          source: hw4
+          source-page: 780
+          text:
+            - to act treacherously, perfidiously (في or ب or ه toward s.o.), doublecross, deceive, betray, delude (ب or ه s.o.)
       derived:
         - derivation: verbal-noun
           text: غَدْر

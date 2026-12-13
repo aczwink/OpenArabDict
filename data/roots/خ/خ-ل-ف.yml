@@ -119,6 +119,18 @@ root:
               text:
                 - conflicting
 
+    - form: 5
+      type: verb
+      derived:
+        - derivation: verbal-noun
+          translations:
+            - dialect: msa
+              source: hw4
+              source-page: 299
+              text:
+                - backwardness
+                - retardation (in development)
+
     - type: verb
       form: 8
       translations:
